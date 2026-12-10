@@ -1,0 +1,18 @@
+export const ROUTES = {
+  HOME: "/",
+  LOGIN: "/login",
+  REGISTER: "/register",
+  DASHBOARD: "/dashboard",
+  APPOINTMENTS: "/appointments",
+  PATIENTS: "/patients",
+  DOCTORS: "/doctors",
+  DEPARTMENTS: "/departments",
+  MEDICAL_RECORDS: "/medical-records",
+  PRESCRIPTIONS: "/prescriptions",
+  LABORATORY: "/laboratory",
+  PHARMACY: "/pharmacy",
+  BILLING: "/billing",
+  ANALYTICS: "/analytics",
+  PROFILE: "/profile",
+  SETTINGS: "/settings",
+} as const;
