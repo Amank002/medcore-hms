@@ -1,214 +1,182 @@
-**# MedCore HMS – Hospital Management System**
+# 🏥 MedCore HMS – Hospital Management System
+
+A modern, responsive, and professional **Hospital Management System (HMS)** designed to streamline hospital operations, improve healthcare administration, and manage essential hospital services through a centralized dashboard.
+
+## 🌐 Live Demo
+
+**Vercel Deployment:** [View MedCore HMS](https://medcore-hms-topaz.vercel.app/)
+
+**GitHub Repository:** [View Source Code](https://github.com/Amank002/medcore-hms)
+
+---
+
+## 📌 Project Overview
+
+MedCore HMS is a web-based hospital management platform that provides a centralized interface for managing patients, doctors, appointments, departments, medical records, prescriptions, laboratory operations, pharmacy, billing, and analytics.
+
+The platform focuses on a clean user interface, organized navigation, responsive layouts, and efficient hospital workflow management.
+
+## ✨ Features
+
+- **Dashboard:** Centralized overview of hospital activities.
+- **Patient Management:** Manage patient information and records.
+- **Doctor Management:** Organize doctor profiles and details.
+- **Appointment Management:** Manage hospital appointments.
+- **Department Management:** Organize hospital departments.
+- **Medical Records:** Maintain patient medical information.
+- **Prescriptions:** Manage prescription information.
+- **Laboratory:** Organize laboratory operations.
+- **Pharmacy:** Manage pharmacy-related activities.
+- **Billing:** Handle billing information.
+- **Analytics:** View hospital operational insights.
+- **Authentication:** Login and registration functionality.
+- **Profile Management:** Update user profile information.
+- **Settings:** Manage application preferences.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile screens.
 
+## 🛠️ Technology Stack
+
+### Frontend
+- Next.js
+- React.js
+- TypeScript
+- Tailwind CSS
+- Zustand
+- Lucide React
 
+### Backend
+- Python
+- Django
+- Django REST Framework
+- JWT Authentication
 
-**A modern hospital management system built with Next.js, TypeScript, Tailwind CSS, and Django REST Framework.**
+### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+- Vercel
 
+## 📂 Project Structure
 
+```text
+medcore-hms/
+│
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── app/
+│       ├── components/
+│       ├── hooks/
+│       ├── services/
+│       ├── store/
+│       ├── types/
+│       └── lib/
+│
+├── backend/
+│   ├── accounts/
+│   ├── config/
+│   └── manage.py
+│
+└── README.md
+```
 
-**## Project Overview**
+## ⚙️ Installation and Setup
 
+### 1. Clone the repository
 
+```bash
+git clone https://github.com/Amank002/medcore-hms.git
+cd medcore-hms
+```
 
-**MedCore HMS is designed to simplify hospital operations through a centralized dashboard for managing healthcare workflows.**
+### 2. Frontend Setup
 
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
+Frontend runs at:
 
-**## Features**
+```text
+http://localhost:3000
+```
 
+### 3. Backend Setup
 
+Open another terminal:
 
-**- Modern dashboard and navigation**
+```bash
+cd backend
+python -m venv venv
+```
 
-**- User login and registration**
+Activate the virtual environment on Windows:
 
-**- Profile management**
+```powershell
+venv\Scripts\activate
+```
 
-**- Patient management**
+Install dependencies:
 
-**- Doctor management**
+```bash
+pip install django djangorestframework djangorestframework-simplejwt django-cors-headers
+```
 
-**- Appointment management**
+Apply migrations:
 
-**- Department management**
+```bash
+python manage.py makemigrations
+python manage.py migrate
+```
 
-**- Medical records**
+Start the Django server:
 
-**- Prescriptions**
+```bash
+python manage.py runserver
+```
 
-**- Laboratory management**
+Backend runs at:
 
-**- Pharmacy management**
+```text
+http://127.0.0.1:8000
+```
 
-**- Billing and analytics**
+## 🔐 Environment Variables
 
+Create a `.env.local` file inside the frontend directory:
 
+```env
+NEXT_PUBLIC_API_URL=http://127.0.0.1:8000/api
+```
 
-**\*Note: Features that are not yet connected to the backend or fully implemented are still under development.\***
+Configure the backend environment variables and production database credentials separately before deployment.
 
+## 🚀 Deployment
 
+The frontend is designed for deployment on Vercel.
 
-**## Technology Stack**
+1. Import the GitHub repository into Vercel.
+2. Set the Root Directory to `frontend`.
+3. Configure the required environment variables.
+4. Deploy the application.
 
+The Django backend must be deployed separately to a Python-compatible hosting provider and configured with the production API URL.
 
+## 🎯 Project Objective
 
-**\*\*Frontend\*\***
+The objective of MedCore HMS is to develop a modern and user-friendly hospital management platform that simplifies administrative workflows and provides a centralized system for managing essential hospital operations.
 
-**- Next.js**
+## 👨‍💻 Developer
 
-**- React**
+**Aman Kumar**
 
-**- TypeScript**
+- GitHub: [Amank002](https://github.com/Amank002)
+- LinkedIn: [Aman Kumar](https://www.linkedin.com/in/aman-kumar-7b37b7340/)
 
-**- Tailwind CSS**
+---
 
-**- Zustand**
+⭐ If you find this project interesting, consider giving the repository a star.
 
-**- Lucide React**
-
-
-
-**\*\*Backend\*\***
-
-**- Python**
-
-**- Django**
-
-**- Django REST Framework**
-
-**- JWT Authentication**
-
-
-
-**\*\*Database\*\***
-
-**- SQLite (development)**
-
-
-
-**## Project Structure**
-
-
-
-**```text**
-
-**medcore-hms/**
-
-**├── backend/**
-
-**│   ├── accounts/**
-
-**│   ├── config/**
-
-**│   └── manage.py**
-
-**├── frontend/**
-
-**│   ├── public/**
-
-**│   ├── src/**
-
-**│   │   ├── app/**
-
-**│   │   ├── components/**
-
-**│   │   ├── hooks/**
-
-**│   │   ├── services/**
-
-**│   │   ├── store/**
-
-**│   │   └── types/**
-
-**│   └── package.json**
-
-**├── .gitignore**
-
-**└── README.md**
-
-**```**
-
-
-
-**## Getting Started**
-
-
-
-**### Frontend**
-
-
-
-**```bash**
-
-**cd frontend**
-
-**npm install**
-
-**npm run dev**
-
-**```**
-
-
-
-**Open http://localhost:3000.**
-
-
-
-**### Backend**
-
-
-
-**```bash**
-
-**cd backend**
-
-**python -m venv venv**
-
-**venv\\Scripts\\activate**
-
-**pip install -r requirements.txt**
-
-**python manage.py migrate**
-
-**python manage.py runserver**
-
-**```**
-
-
-
-**## Environment Variables**
-
-
-
-**Create `frontend/.env.local`:**
-
-
-
-**```env**
-
-**NEXT\_PUBLIC\_API\_URL=http://127.0.0.1:8000/api**
-
-**```**
-
-
-
-**## Developer**
-
-
-
-**\*\*Aman Kumar\*\***
-
-
-
-**- GitHub: https://github.com/Amank002**
-
-**- LinkedIn: https://www.linkedin.com/in/aman-kumar-7b37b7340**
-
-
-
-**## License**
-
-
-
-**This project is currently available for educational and portfolio purposes.**
-
+**MedCore HMS – Simplifying Hospital Management Through Technology.**
